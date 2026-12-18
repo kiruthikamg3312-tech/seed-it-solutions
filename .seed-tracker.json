@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-17T17:34:31.716Z"
+    },
+    "Q0.28": {
+      "questionId": "Q0.28",
+      "title": "Maximum of Three Numbers using Ternary",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary",
+      "lastSolvedAt": "2026-12-18T15:18:20.556Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T17:34:31.716Z"
+  "lastSynced": "2026-12-18T15:18:20.556Z"
 }
