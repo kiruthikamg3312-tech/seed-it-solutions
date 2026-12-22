@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
       "lastSolvedAt": "2026-12-22T15:31:28.684Z"
+    },
+    "Q0.77": {
+      "questionId": "Q0.77",
+      "title": "Reverse Number Triangle Pattern",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T15:32:45.351Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-22T15:31:28.684Z"
+  "lastSynced": "2026-12-22T15:32:45.351Z"
 }
