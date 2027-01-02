@@ -156,8 +156,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.227-reverse-second-half-of-array",
       "lastSolvedAt": "2026-12-31T14:30:33.534Z"
+    },
+    "Q0.290": {
+      "questionId": "Q0.290",
+      "title": "Armstrong Number Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.290-armstrong-number-check",
+      "lastSolvedAt": "2027-01-02T15:17:19.734Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-31T14:30:33.534Z"
+  "lastSynced": "2027-01-02T15:17:19.734Z"
 }
